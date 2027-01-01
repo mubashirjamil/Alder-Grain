@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Grain POS",
+  "description": "A calm, touch-friendly restaurant point-of-sale system with photo ordering, happy-hour discounts, kitchen display, reservations and waitlist, sold-out inventory controls, and printable end-of-day reports saved in the browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
